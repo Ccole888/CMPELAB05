@@ -1,1 +1,1 @@
-# CMPELAB05
+The ASM program is built to be deployed alongside a C driver, which is not included in the requirmets of the lab.
